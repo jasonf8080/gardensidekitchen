@@ -1,6 +1,6 @@
 import { SEO } from '../components/main'
 import { MenuHero, MenuSection, MenuNote } from '../components/Menu'
-import { menuMorning, menuLunch, menuLunchFocaccia, menuAfternoonEvening } from '../data/data.js'
+import { menuMorning, menuLunch, menuLunchFocaccia } from '../data/data.js'
 
 function Menu() {
   return (
@@ -13,21 +13,16 @@ function Menu() {
       <MenuHero />
       <MenuNote />
       <MenuSection
-        heading="Morning (or until sold out)"
+        heading="AM (or until sold out)"
         items={menuMorning}
         tone="light"
       />
       <MenuSection
         heading="Afternoon (or until sold out)"
         items={menuLunch}
-        secondaryHeading="Focaccia Sandwiches"
+        primaryHeading="Focaccia Sandwiches"
+        secondaryHeading="Boards"
         secondaryItems={menuLunchFocaccia}
-        tone="light"
-      />
-      <MenuSection
-        heading="Afternoon / Evening"
-        items={menuAfternoonEvening}
-        note="To pair with your wines!"
         tone="light"
       />
     </>

@@ -5,7 +5,15 @@ import useScrollReveal from '../../hooks/useScrollReveal.js'
  * Shared list layout for a menu category (Food, Drinks). Two-column on
  * desktop so a 10-item list doesn't run too long down the page.
  */
-function MenuSection({ heading, items, tone = 'light', secondaryHeading = null, secondaryItems = [], note = null }) {
+function MenuSection({
+  heading,
+  items,
+  tone = 'light',
+  primaryHeading = null,
+  secondaryHeading = null,
+  secondaryItems = [],
+  note = null,
+}) {
   const sectionRef = useRef(null)
   useScrollReveal(sectionRef, '[data-reveal]', { stagger: 0.05 })
 
@@ -42,7 +50,14 @@ function MenuSection({ heading, items, tone = 'light', secondaryHeading = null, 
           </p>
         )}
 
-        <ul className="mt-10 grid grid-cols-1 gap-x-12 gap-y-8 md:grid-cols-2">
+        {primaryHeading && (
+          <div className="mt-10 mb-6 flex items-center gap-4" data-reveal>
+            <h3 className="font-display text-2xl md:text-3xl">{primaryHeading}</h3>
+            <span className={`h-px flex-1 ${isDark ? 'bg-secondary/20' : 'bg-primary/15'}`} aria-hidden="true" />
+          </div>
+        )}
+
+        <ul className={`${primaryHeading ? 'mt-0' : 'mt-10'} grid grid-cols-1 gap-x-12 gap-y-8 md:grid-cols-2`}>
           {primaryItems.map(renderItem)}
         </ul>
 

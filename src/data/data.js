@@ -174,48 +174,58 @@ export const aboutSections = {
 export const menuMorning = [
   {
     name: 'Quiche',
-    description: 'Spinach, shiitake, bacon, onion, Gruyère',
+    description: 'Spinach, broccoli, onions, Gruyère, soppressata',
     price: '$7.50',
   },
   {
     name: 'Egg Bites',
-    description: 'Spinach, shiitake, onion, cheddar',
+    description: 'Cheddar, broccoli, onions',
     price: '$6.50',
   },
   {
-    name: 'Parfait',
-    description: 'Yogurt, homemade jam, granola',
-    price: '$6.50',
+    name: 'Assorted Baked Goods',
+    description: '',
+    price: '',
   },
 ]
 
 export const menuLunch = [
   {
-    name: 'Focaccia Sandwich',
-    description: 'Butternut squash, kale pesto, spinach, Asiago on Parmesan focaccia',
+    name: 'Beef Focaccia',
+    description: 'Beef, goat cheese, pickled onions',
     price: '$13.95',
   },
   {
-    name: 'Focaccia Sandwich',
-    description: 'Butternut squash, prosciutto, kale pesto, spinach, Asiago',
+    name: 'Turkey Focaccia',
+    description: 'Turkey, kale pesto, cheddar, spinach',
     price: '$15.95',
+  },
+  {
+    name: 'Grilled Cheese',
+    description: 'Manchego, honey mustard on Wild Suns organic sourdough\n• Add Chorizo (Iberian, acorn-fed) — $3.00',
+    price: '$11.50',
   },
 ]
 
-export const menuLunchFocaccia = []
-
-export const menuAfternoonEvening = [
+export const menuLunchFocaccia = [
   {
     name: 'Cheese Board',
-    description: '3 cheeses',
+    description: '3 cheeses + crostini\nPairs perfectly with wines!',
     price: '$18.00',
   },
   {
-    name: 'Cheese & Salami Board',
-    description: '3 cheeses, prosciutto, soppressata',
+    name: 'Cheese & Salumi Board',
+    description: 'Cheeses, prosciutto, soppressata, chorizo, crostini',
     price: '$21.00',
   },
+  {
+    name: 'Grazing Board',
+    description: 'Eggplant caponata, bean salad, olives + focaccia',
+    price: '$15.00',
+  },
 ]
+
+export const menuAfternoonEvening = []
 
 export const menuDrinks = [
   {
