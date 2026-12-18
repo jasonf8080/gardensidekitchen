@@ -174,58 +174,53 @@ export const aboutSections = {
 export const menuMorning = [
   {
     name: 'Quiche',
-    description: 'Spinach, broccoli, onions, Gruyère, soppressata',
+    description: 'Spinach, onions, shiitakes, Gruyère, rosemary ham.',
     price: '$7.50',
   },
   {
     name: 'Egg Bites',
-    description: 'Cheddar, broccoli, onions',
+    description: 'Cottage cheese, spinach, onions, Gruyère, shiitakes.',
     price: '$6.50',
   },
   {
     name: 'Assorted Baked Goods',
-    description: '',
+    description: 'All made on the premises!',
     price: '',
   },
 ]
 
 export const menuLunch = [
   {
-    name: 'Beef Focaccia',
-    description: 'Beef, goat cheese, pickled onions',
-    price: '$13.95',
-  },
-  {
-    name: 'Turkey Focaccia',
-    description: 'Turkey, kale pesto, cheddar, spinach',
+    name: 'Focaccia Sandwich',
+    description: 'Mozzarella, stracciatella, prosciutto, ’nduja (chili sausage), sun-dried tomatoes, pesto (nuts), arugula.',
     price: '$15.95',
   },
   {
-    name: 'Grilled Cheese',
-    description: 'Manchego, honey mustard on Wild Suns organic sourdough\n• Add Chorizo (Iberian, acorn-fed) — $3.00',
+    name: 'Grilled Manchego & Brie Cheese',
+    description: 'Cranberry jam, mustard.',
     price: '$11.50',
   },
-]
-
-export const menuLunchFocaccia = [
   {
     name: 'Cheese Board',
-    description: '3 cheeses + crostini\nPairs perfectly with wines!',
+    description: 'Pairs perfectly with South Salem Winery’s wines.',
     price: '$18.00',
   },
   {
-    name: 'Cheese & Salumi Board',
-    description: 'Cheeses, prosciutto, soppressata, chorizo, crostini',
+    name: 'Cheese & Salumi',
+    description: '',
     price: '$21.00',
   },
   {
     name: 'Grazing Board',
-    description: 'Eggplant caponata, bean salad, olives + focaccia',
-    price: '$15.00',
+    description: 'Caponata, lemon hummus, olives, focaccia.',
+    price: '$13.00',
+  },
+  {
+    name: 'Spinach & Arugula Salad',
+    description: 'Goat cheese, beets, pickled onions, toasted pumpkin seeds.',
+    price: '$13.95',
   },
 ]
-
-export const menuAfternoonEvening = []
 
 export const menuDrinks = [
   {
