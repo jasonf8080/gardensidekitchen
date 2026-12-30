@@ -27,7 +27,7 @@ function MenuSection({
         <h3 className="text-xl md:text-2xl">{item.name}</h3>
         {item.price ? <span className="whitespace-nowrap text-lg text-accent md:text-xl">{item.price}</span> : null}
       </div>
-      <p className={`mt-1 text-base leading-relaxed md:text-lg ${isDark ? 'text-secondary/70' : 'text-primary/65'}`}>
+      <p className={`mt-1 text-base leading-relaxed whitespace-pre-line md:text-lg ${isDark ? 'text-secondary/70' : 'text-primary/65'}`}>
         {item.description}
       </p>
     </li>

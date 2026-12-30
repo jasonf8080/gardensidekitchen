@@ -173,52 +173,62 @@ export const aboutSections = {
 
 export const menuMorning = [
   {
-    name: 'Quiche',
-    description: 'Spinach, onions, shiitakes, Gruyère, rosemary ham.',
-    price: '$7.50',
+    name: 'Hot Chocolate',
+    description: 'With handmade marshmallows.',
+    price: '',
   },
   {
-    name: 'Egg Bites',
-    description: 'Cottage cheese, spinach, onions, Gruyère, shiitakes.',
-    price: '$6.50',
+    name: 'Quiche or Egg Bites',
+    description: 'Spinach, onions, shiitakes, Gruyère.',
+    price: '',
   },
   {
-    name: 'Assorted Baked Goods',
-    description: 'All made on the premises!',
+    name: 'Blueberry Cranberry Scones',
+    description: '',
+    price: '',
+  },
+  {
+    name: 'Ricotta & Orange Muffins',
+    description: '',
+    price: '',
+  },
+  {
+    name: 'Cinnamon & Brown Sugar Babka',
+    description: 'With candied fruits.',
+    price: '',
+  },
+  {
+    name: 'Cranberry Apple Frangipane',
+    description: 'Gluten-free',
+    price: '',
+  },
+  {
+    name: 'Brownie & Pistachio Cheesecake',
+    description: 'Pistachio cheesecake with chocolate ganache.',
     price: '',
   },
 ]
 
 export const menuLunch = [
   {
-    name: 'Focaccia Sandwich',
-    description: 'Mozzarella, stracciatella, prosciutto, ’nduja (chili sausage), sun-dried tomatoes, pesto (nuts), arugula.',
-    price: '$15.95',
+    name: 'Focaccia',
+    description: 'Squash, ’nduja, prosciutto, arugula.',
+    price: '',
   },
   {
-    name: 'Grilled Manchego & Brie Cheese',
-    description: 'Cranberry jam, mustard.',
-    price: '$11.50',
+    name: 'Focaccia',
+    description: 'Tomato, stracciatella, Parmesan.',
+    price: '',
   },
   {
-    name: 'Cheese Board',
-    description: 'Pairs perfectly with South Salem Winery’s wines.',
-    price: '$18.00',
+    name: 'Focaccia Sticks',
+    description: 'Olives, tomatoes.',
+    price: '',
   },
   {
-    name: 'Cheese & Salumi',
-    description: '',
-    price: '$21.00',
-  },
-  {
-    name: 'Grazing Board',
-    description: 'Caponata, lemon hummus, olives, focaccia.',
-    price: '$13.00',
-  },
-  {
-    name: 'Spinach & Arugula Salad',
-    description: 'Goat cheese, beets, pickled onions, toasted pumpkin seeds.',
-    price: '$13.95',
+    name: 'Arugula Salad',
+    description: 'Arugula, beets, pickled onions, goat cheese.',
+    price: '',
   },
 ]
 
@@ -294,6 +304,8 @@ export const menuDrinks = [
     price: '$4.00',
   },
 ]
+
+export const menuNewYearsEve = [...menuMorning, ...menuLunch]
 
 // PLACEHOLDER — no customer reviews were published anywhere.
 export const reviews = []
